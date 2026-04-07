@@ -1,0 +1,7 @@
+{
+  "name": "HYDRA Regulatory Intelligence",
+  "category": "Services & Endpoints",
+  "logoUrl": "/logos/hydra-regulatory-intelligence.png",
+  "description": "Pay-per-call regulatory intelligence API for prediction markets. Real-time SEC, CFTC, Fed, and FinCEN monitoring with trading signals for Polymarket and Kalshi. Oracle resolution data for UMA and Chainlink. Accepts USDC on Base via x402.",
+  "websiteUrl": "https://hydra-api-nlnj.onrender.com"
+}
